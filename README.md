@@ -1,7 +1,8 @@
 # rim_rule
 
-Lean 4 + mathlib formalization of Theorem 1 (the Rim rule) for neural codes, and of
-70 counterexamples to Conjecture 3.13 of Gambacini, Jeffs, Macdonald, Shiu (arXiv 1912.00963).
+Lean 4 + mathlib formalization of the Rim rule for neural codes (Theorem 3.2 in the paper;
+`theorem1a` / `theorem1b` in Lean), and of 70 counterexamples to Conjecture 3.13 of
+Gambacini, Jeffs, Macdonald, Shiu (arXiv 1912.00963).
 That conjecture says every locally good code on at most 7 neurons is open-convex or
 closed-convex.
 
@@ -18,6 +19,9 @@ Neural Codes* (arXiv link coming soon).
   codes is a neural code, is locally good, and is neither open-convex nor closed-convex.
   `RimRule.Rim70.all70_nodup` shows they are distinct. `RimRule.conj313_counterexample'`
   states one of them on its own.
+
+The paper reports 103 counterexamples. The other 33 come from codes with a wheel (Appendix B of
+the paper); their role assignments and local goodness were checked by computer, not in Lean.
 
 "Locally good" is the definition from arXiv 1912.00963 (Def 2.14–2.15): every nonempty face
 of Δ(C) whose link is not contractible is a codeword (`RimRule.LocallyGood`). Lean checks a
