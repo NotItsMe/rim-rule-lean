@@ -6,7 +6,7 @@ import RimRule.Defs
 set_option linter.style.header false
 
 /-!
-# Stage 8 data: 70 codes that Theorem 1 rules out
+# Data: 70 codes that Theorem 1 rules out
 
 Generated from `data/rim70.json`. Source: WheelsCode, github.com/aruysdeperez/WheelsCode,
 `{Five,Six,Seven}Fac_WIRE_WHEEL_6.sage`. The filter solved = 0, wheel = 0, reduced = 1,

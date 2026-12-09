@@ -6,8 +6,7 @@ set_option linter.style.header false
 /-!
 # Theorem 1(b), Case A: the overlap case
 
-Source: council part-2 note §2 ("Case A (overlap)"), with the referee's repair: H1ₘ is applied
-at the infimum point `c` itself, which need not lie in `U_j`.
+H1ₘ is applied at the infimum point `c` itself, which need not lie in `U_j`.
 
 **Setting.** `U₁,…,Uₙ` is an open convex realization of `C` in a stimulus space `X`, and
 * `a ∈ U_imp ∖ U_j` (from H5′),
@@ -47,7 +46,7 @@ theorem mem_inter_union {U : Fin n → Set E} {σ τ : Finset (Fin n)} {x : E} :
   simp only [mem_inter_iff_subset_codeword, Finset.union_subset_iff]
 
 /-- If `σ ≠ ∅`, then `U_σ ⊆ X` (every `U_s ⊆ X`). This is how we know a codeword is read
-at a point of the stimulus space (referee fix 3). -/
+at a point of the stimulus space. -/
 theorem mem_X_of_mem_inter {C : Finset (Finset (Fin n))} {X : Set E} {U : Fin n → Set E}
     (hR : IsRealization C X U) {σ : Finset (Fin n)} (hσ : σ.Nonempty) {x : E}
     (hx : x ∈ inter U σ) : x ∈ X := by

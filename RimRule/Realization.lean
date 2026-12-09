@@ -6,7 +6,7 @@ import Mathlib.Analysis.Convex.Contractible
 set_option linter.style.header false
 
 /-!
-# Geometric realization of a finite simplicial complex (Stage 10a)
+# Geometric realization of a finite simplicial complex
 
 For a complex `K : Finset (Finset (Fin n))` on the vertex set `Fin n`, its **geometric
 realization** `realization K ⊆ (Fin n → ℝ)` is the set of points `x` with

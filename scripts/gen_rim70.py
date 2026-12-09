@@ -1,4 +1,4 @@
-"""Generate the Stage 8 Lean files from data/rim70.json.
+"""Generate the Lean files under RimRule/Rim70/ from data/rim70.json.
 
 Usage (from the project root):  python scripts/gen_rim70.py [--limit N]
 
@@ -139,7 +139,7 @@ def missing_faces(C):
 CHUNKS = 2  # proof files per half, so `lake build` can check them in parallel
 
 DATA_DOC = """/-!
-# Stage 8 data: 70 codes that Theorem 1 rules out
+# Data: 70 codes that Theorem 1 rules out
 
 Generated from `data/rim70.json`. Source: WheelsCode, github.com/aruysdeperez/WheelsCode,
 `{Five,Six,Seven}Fac_WIRE_WHEEL_6.sage`. The filter solved = 0, wheel = 0, reduced = 1,
@@ -152,7 +152,7 @@ and for Theorem 1(a) (`closedRoles`), copied from the JSON.
 """
 
 BASIC = """/-!
-# Stage 8: bundled hypotheses of Theorem 1
+# Bundled hypotheses of Theorem 1
 
 `Hyps1b C R` and `Hyps1a C R` are the hypotheses of `Theorem1b` and `Theorem1a`
 (`RimRule/Defs.lean`), bundled so one `decide +kernel` checks them all.
@@ -190,7 +190,7 @@ end RimRule.Rim70
 """
 
 CONVEX_DOC = """/-!
-# Stage 8: the codes are neither open-convex nor closed-convex (part {part} of {total})
+# The codes are neither open-convex nor closed-convex (part {part} of {total})
 
 For each code, `decide +kernel` checks every hypothesis of Theorem 1(b) with its open roles and
 every hypothesis of Theorem 1(a) with its closed roles (`hyps`). Then `theorem1b` and `theorem1a`
@@ -200,7 +200,7 @@ give `not_convex`: the code is neither open-convex nor closed-convex. `isNeuralC
 """
 
 LINKS_DOC = """/-!
-# Stage 8: the codes are locally good, up to one cited fact (part {part} of {total})
+# The codes are locally good (part {part} of {total})
 
 For each code, `cert` lists every nonempty face of `Δ(C)` that is not a codeword and equals its
 hull (these include all intersections of maximal codewords), with a sequence of elementary
@@ -208,9 +208,6 @@ collapses that takes its link to a single vertex. `decide +kernel` checks the ce
 (`certOK`). `locallyGoodC_of_certOK` (`RimRule/LocallyGood.lean`) then gives `LocallyGoodC C`:
 every other nonempty non-codeword face has a cone link, which collapses by the general lemma
 `collapsible_of_cone`, so no face is skipped.
-
-Collapsible ⇒ contractible is the one cited textbook fact, not proved here (see the module
-doc of `RimRule/LocallyGood.lean`).
 -/
 """
 
@@ -333,13 +330,12 @@ theorem all70_spec :
   rcases hC with {pats}
 {cases}"""
     summ_doc = f"""/-!
-# Stage 8 summary
+# Summary
 
 `all70` lists the {len(names)} codes of `data/rim70.json`; `all70_nodup` says they are distinct.
 `all70_spec`: each is a neural code, satisfies `LocallyGoodC`, and is neither open-convex nor
-closed-convex (Theorem 1). With the one cited fact collapsible ⇒ contractible (not proved
-here; see `RimRule/LocallyGood.lean`), `LocallyGoodC` means locally good, so each code is a
-counterexample to Conjecture 3.13 of Gambacini–Jeffs–Macdonald–Shiu (`RimRule/Conj313.lean`).
+closed-convex (Theorem 1). `LocallyGoodC` implies locally good (`RimRule/Mandatory.lean`), so
+each code is a counterexample to Conjecture 3.13 of Gambacini–Jeffs–Macdonald–Shiu (`RimRule/Conj313.lean`).
 -/
 """
     write(out / "Summary.lean", "".join(f"import {m}\n" for m in mods), summ_doc, summ)

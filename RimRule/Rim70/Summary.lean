@@ -9,13 +9,12 @@ import RimRule.Rim70.Links2
 set_option linter.style.header false
 
 /-!
-# Stage 8 summary
+# Summary
 
 `all70` lists the 70 codes of `data/rim70.json`; `all70_nodup` says they are distinct.
 `all70_spec`: each is a neural code, satisfies `LocallyGoodC`, and is neither open-convex nor
-closed-convex (Theorem 1). With the one cited fact collapsible ⇒ contractible (not proved
-here; see `RimRule/LocallyGood.lean`), `LocallyGoodC` means locally good, so each code is a
-counterexample to Conjecture 3.13 of Gambacini–Jeffs–Macdonald–Shiu (`RimRule/Conj313.lean`).
+closed-convex (Theorem 1). `LocallyGoodC` implies locally good (`RimRule/Mandatory.lean`), so
+each code is a counterexample to Conjecture 3.13 of Gambacini–Jeffs–Macdonald–Shiu (`RimRule/Conj313.lean`).
 -/
 
 namespace RimRule.Rim70

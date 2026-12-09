@@ -19,7 +19,7 @@ import RimRule
 #print axioms RimRule.theorem1a
 #print axioms RimRule.C033_not_isOpenConvex
 #print axioms RimRule.C033_not_isClosedConvex
--- Stage 10a: geometric realization
+-- geometric realization
 #check @RimRule.realization
 #print axioms RimRule.realization_singleton_empty
 #print axioms RimRule.not_contractibleSpace_realization_singleton_empty
@@ -29,12 +29,12 @@ import RimRule
 #print axioms RimRule.realization_powerset_eq_convexHull
 #print axioms RimRule.contractibleSpace_realization_powerset
 #print axioms RimRule.realization_eq_iUnion_convexHull
--- Stage 10b: cones
+-- cones
 #check @RimRule.contractibleSpace_realization_cone
 #print axioms RimRule.starConvex_realization_cone
 #print axioms RimRule.contractibleSpace_realization_cone
 #print axioms RimRule.contractibleSpace_realization_link_of_hull_ne
--- Stage 10c: an elementary collapse is a deformation retraction
+-- an elementary collapse is a deformation retraction
 #check @RimRule.realization_deformationRetract
 #print axioms RimRule.realization_deformationRetract
 #print axioms RimRule.realizationCollapseHEquiv
@@ -42,14 +42,14 @@ import RimRule
 #print axioms RimRule.pushAlong_mem
 #print axioms RimRule.pushAlong_one_mem
 #print axioms RimRule.pushAlong_of_mem_elemCollapse
--- Stage 10d: collapsible ⇒ contractible
+-- collapsible ⇒ contractible
 #check @RimRule.contractibleSpace_realization_of_collapsible
 #print axioms RimRule.contractibleSpace_realization_of_collapsible
 #print axioms RimRule.contractibleSpace_realization_link_of_collapsible
 #print axioms RimRule.nonempty_hequiv_of_collapsesTo
 #print axioms RimRule.isComplex_elemCollapse
 #print axioms RimRule.collapsesTo_subset
--- Stage 10e: the papers' "locally good"; the counterexample with nothing cited
+-- the papers' "locally good"; the counterexample with nothing cited
 #check @RimRule.LocallyGood
 #check @RimRule.IsMandatory
 #check @RimRule.conj313_counterexample'

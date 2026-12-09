@@ -7,9 +7,6 @@ set_option linter.style.header false
 /-!
 # Theorem 1(b), Case B: the lowest-point case
 
-Source: council part-2 note §2 ("Case B (no overlap)"), with referee fixes 2–4
-(the cases `r = a`, `r = b`, `h(r) = 0`, and where codewords are read).
-
 **Setting.** `U₁,…,Uₙ` is an open convex realization of `C` in a stimulus space `X`, and
 * `a ∈ U_imp ∖ U_j` (H5′), `b ∈ U_jmp` (H6), `z ∈ U_ijm` (H7),
 * `[a, b]` misses `W = U_i ∩ U_j` (the Case B assumption, the negation of Case A's).
@@ -40,11 +37,11 @@ paper's `r`. But the argument below never needs non-degeneracy, so B1 of the pap
 3. Rockafellar 6.1 puts `(a, r)` in `U_i`, and convexity puts it in `U_m`. So `y ∈ U_i ∩ U_m`,
    `y ∉ U_j`, and `y ∈ X` (σ_i ≠ ∅). **H1ₘ** gives `y ∈ U_k`. So `(a, r) ⊆ U_k` and
    `r ∈ cl U_k`. If `r = a`, then `(a, a) = {a}` in mathlib, so the same argument is H1ₘ
-   applied at `a` (the referee's fix for `r = a`); no separate case is needed.
+   applied at `a`; no separate case is needed.
 4. Mirror: `(b, r) ⊆ U_l` via **H2ₘ** (points lie in `U_j ⊆ X`, since `a ∉ U_j` forces
    `σ_j ≠ ∅`). So `r ∈ cl U_l`. If `r = b`, this is H2ₘ at `b`, where `b ∉ U_i` comes from the
    key fact (`b` has z-weight 0).
-5. **H3** gives a point of `U_k ∩ U_l`, so Rockafellar 6.5 (Stage 3) gives
+5. **H3** gives a point of `U_k ∩ U_l`, so Rockafellar 6.5 (`RimRule/Rockafellar.lean`) gives
    `r ∈ cl U_k ∩ cl U_l ⊆ cl (U_k ∩ U_l)`.
 6. `U_m` is open and contains `r`, so it meets `U_k ∩ U_l` at some `y`. `σ_m ≠ ∅` (H3 + H4), so
    `y ∈ X`, and its codeword contains `k ∪ l ∪ m`, which breaks **H4**.

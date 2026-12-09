@@ -9,9 +9,6 @@ set_option linter.style.header false
 
 `theorem1a` proves `Theorem1a` exactly as stated in `RimRule/Defs.lean`.
 
-Source: council part-2 note §1 ("Closed Rim: statement and full proof") and §5, with the
-referee fixes (fix 4: in closed Case B, `h(r) > 0`; fix 3: where codewords are read).
-
 **Setting.** `V₁,…,Vₙ` is a closed convex realization of `C` in a stimulus space `X`, and
 * `a ∈ V_imp ∖ V_j` (H5′), `b ∈ V_jmp` (H6), `z ∈ V_ijm` (H7).
 

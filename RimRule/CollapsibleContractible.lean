@@ -4,24 +4,23 @@ import RimRule.Collapse
 set_option linter.style.header false
 
 /-!
-# Collapsible ⇒ contractible (Stage 10d)
+# Collapsible ⇒ contractible
 
 `contractibleSpace_realization_of_collapsible`: if `K` is a simplicial complex and
 `Collapsible K` (a list of elementary collapses takes `K` to a single vertex `{∅, {v}}`),
 then the geometric realization `|K|` is contractible.
 
-This is the fact that Stages 8–9 cited without proof ("collapsible ⇒ contractible"). The proof
-is induction on the list of collapses:
+The proof is induction on the list of collapses:
 
 * each elementary collapse `K ↘ K'` gives a homotopy equivalence `|K| ≃ₕ |K'|`
-  (`realizationCollapseHEquiv`, Stage 10c), provided the free face is nonempty;
+  (`realizationCollapseHEquiv`, `RimRule/Collapse.lean`), provided the free face is nonempty;
 * the free face is nonempty because the final complex `{∅, {v}}` still contains `∅`, and a
   collapse never adds faces (`collapsesTo_subset`), so `∅` is never removed;
-* the end point `|{∅, {v}}|` is a single point (`realization_vertex`, Stage 10a), which is
+* the end point `|{∅, {v}}|` is a single point (`realization_vertex`), which is
   contractible, and contractibility passes back along homotopy equivalences
   (mathlib's `ContinuousMap.HomotopyEquiv.contractibleSpace`).
 
-Each intermediate complex is again a complex (`isComplex_elemCollapse`), which 10c needs.
+Each intermediate complex is again a complex (`isComplex_elemCollapse`), which `RimRule/Collapse.lean` needs.
 -/
 
 namespace RimRule

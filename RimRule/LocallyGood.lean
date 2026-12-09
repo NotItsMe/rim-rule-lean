@@ -18,13 +18,12 @@ is a codeword. Equivalently: every nonempty `σ ∈ Δ(C) ∖ C` has a contracti
 `LocallyGoodC C ⇒ C is locally good` needs one more fact:
 
 * *Collapsible ⇒ contractible.* An elementary collapse is a deformation retraction, so a
-  complex that collapses to a single vertex is contractible. This was cited up to Stage 9;
-  it is now **proved** in Stage 10d (`contractibleSpace_realization_of_collapsible`,
-  `RimRule/CollapsibleContractible.lean`), and the implication is
-  `LocallyGoodC.locallyGood` (`RimRule/Mandatory.lean`, Stage 10e).
+  complex that collapses to a single vertex is contractible. This is proved as
+  `contractibleSpace_realization_of_collapsible` (`RimRule/CollapsibleContractible.lean`), and
+  the implication is `LocallyGoodC.locallyGood` (`RimRule/Mandatory.lean`).
 
 Nothing is cited. In particular, the step from Curto et al. (Cor 4.6 /
-Lemma 1.4: faces that are not intersections of facets have cone links) is now **proved**
+Lemma 1.4: faces that are not intersections of facets have cone links) is proved
 in Lean, for these complexes, as `collapsible_link_of_hull_ne` below.
 
 ## What is proved here
@@ -188,7 +187,7 @@ collapsible link `lk_σ(Δ(C))`.
 
 This implies that `C` is **locally good** in the sense of Gambacini, Jeffs, Macdonald, Shiu
 (arXiv 1912.00963, Def 2.14–2.15: every nonempty `σ ∈ Δ(C)` with non-contractible link is a
-codeword) via **collapsible ⇒ contractible**, proved in Stage 10d; the implication is
+codeword) via **collapsible ⇒ contractible**; the implication is
 `LocallyGoodC.locallyGood` in `RimRule/Mandatory.lean`. -/
 def LocallyGoodC (C : Finset (Finset (Fin n))) : Prop :=
   ∀ σ ∈ delta C, σ.Nonempty → σ ∉ C → Collapsible (link (delta C) σ)

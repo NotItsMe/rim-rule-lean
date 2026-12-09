@@ -7,7 +7,7 @@ import RimRule.Rim70.Basic
 set_option linter.style.header false
 
 /-!
-# Stage 8: the codes are neither open-convex nor closed-convex (part 2 of 2)
+# The codes are neither open-convex nor closed-convex (part 2 of 2)
 
 For each code, `decide +kernel` checks every hypothesis of Theorem 1(b) with its open roles and
 every hypothesis of Theorem 1(a) with its closed roles (`hyps`). Then `theorem1b` and `theorem1a`

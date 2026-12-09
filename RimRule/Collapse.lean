@@ -5,7 +5,7 @@ import RimRule.LocallyGood
 set_option linter.style.header false
 
 /-!
-# An elementary collapse is a deformation retraction (Stage 10c)
+# An elementary collapse is a deformation retraction
 
 Let `K` be a complex and `(σ, τ)` a free pair of `K` (`IsFreeFace K σ τ`) with `σ ≠ ∅`.
 Write `τ = σ ∪ {w}` with `w ∉ σ`, and `K' = elemCollapse K σ τ = K ∖ {σ, τ}`. We prove that

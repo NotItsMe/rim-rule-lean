@@ -7,7 +7,7 @@ import RimRule.LocallyGood
 set_option linter.style.header false
 
 /-!
-# Stage 8: the codes are locally good, up to one cited fact (part 1 of 2)
+# The codes are locally good (part 1 of 2)
 
 For each code, `cert` lists every nonempty face of `Δ(C)` that is not a codeword and equals its
 hull (these include all intersections of maximal codewords), with a sequence of elementary
@@ -15,9 +15,6 @@ collapses that takes its link to a single vertex. `decide +kernel` checks the ce
 (`certOK`). `locallyGoodC_of_certOK` (`RimRule/LocallyGood.lean`) then gives `LocallyGoodC C`:
 every other nonempty non-codeword face has a cone link, which collapses by the general lemma
 `collapsible_of_cone`, so no face is skipped.
-
-Collapsible ⇒ contractible is the one cited textbook fact, not proved here (see the module
-doc of `RimRule/LocallyGood.lean`).
 -/
 
 namespace RimRule.Rim70

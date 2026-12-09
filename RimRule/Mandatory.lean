@@ -4,9 +4,9 @@ import RimRule.CollapsibleContractible
 set_option linter.style.header false
 
 /-!
-# Mandatory codewords and locally good codes, literally (Stage 10e)
+# Mandatory codewords and locally good codes, literally
 
-The papers' definitions, with contractibility of the geometric realization (Stage 10a) in
+The papers' definitions, with contractibility of the geometric realization in
 place of the combinatorial stand-in `LocallyGoodC`.
 
 ## The definitions mirrored
@@ -37,8 +37,7 @@ facets are mandatory, as in the papers.
 
 * `LocallyGoodC.locallyGood : LocallyGoodC C → LocallyGood C`. Every nonempty non-codeword face
   has a collapsible link (`LocallyGoodC`), a collapsible complex has contractible realization
-  (`contractibleSpace_realization_of_collapsible`, Stage 10d), so no such face is mandatory.
-  This replaces the cited fact of Stages 8–9 with a proof.
+  (`contractibleSpace_realization_of_collapsible`), so no such face is mandatory.
 * `locallyGood_iff`: the equivalent form "every nonempty `σ ∈ Δ(C) ∖ C` has a contractible
   link".
 -/
@@ -73,7 +72,7 @@ theorem locallyGood_iff {C : Finset (Finset (Fin n))} :
     exact hc (h σ hΔ hne hσ)
 
 /-- **`LocallyGoodC` implies locally good**, with nothing cited: a collapsible link is
-contractible (Stage 10d). -/
+contractible. -/
 theorem LocallyGoodC.locallyGood {C : Finset (Finset (Fin n))} (h : LocallyGoodC C) :
     LocallyGood C :=
   locallyGood_iff.2 fun σ hΔ hne hσ =>

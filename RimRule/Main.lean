@@ -12,7 +12,7 @@ set_option linter.style.header false
 nor closed-convex. The open half is `theorem1b_open` (below). The closed half is Theorem 1(a)
 (`theorem1a`), because H4 implies F_B (`fB_of_h4`).
 
-Proof (council note §2): take a realization by open convex sets. H5′, H6 and H7 give points
+Proof: take a realization by open convex sets. H5′, H6 and H7 give points
 `a ∈ U_imp ∖ U_j`, `b ∈ U_jmp` and `z ∈ U_ijm`. Either `U_i` and `U_j` overlap on `[a, b]`
 (Case A, `caseA_realSpace`, contradicts F_A) or they don't (Case B, `caseB_realSpace`,
 contradicts H4).

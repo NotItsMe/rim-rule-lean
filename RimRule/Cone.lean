@@ -5,7 +5,7 @@ import RimRule.LocallyGood
 set_option linter.style.header false
 
 /-!
-# The realization of a cone is contractible (Stage 10b)
+# The realization of a cone is contractible
 
 `K` is a **cone with apex `v`** (`IsConeWith K v`, from `RimRule/LocallyGood.lean`) if adding
 `v` to any face gives a face. Geometrically, `|K|` is then the union of the segments from the

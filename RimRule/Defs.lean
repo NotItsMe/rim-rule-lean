@@ -6,13 +6,8 @@ set_option linter.style.header false
 /-!
 # Definitions for Theorem 1 (the Rim rule)
 
-This file mirrors the definitions of the paper write-up line by line
-(source: the author's unpublished note "Rim Theorem Upgrade, part 2" (2026-11-20),
-§5 "Definitions" and "Theorem 1", with the fixes from an unpublished referee report
-on Theorem 1).
-
 It contains only definitions, the decidability instances needed for the census
-(`decide`), the "basic fact" from §5, and the two target statements as `Prop`s.
+(`decide`), and the two target statements as `Prop`s.
 No proofs of the theorem live here.
 
 ## Conventions
@@ -29,8 +24,7 @@ open Set
 
 /-! ### Neural codes -/
 
-/-- Paper: "A **neural code** is `C ⊆ 2^[n]` with `∅ ∈ C`." (This quotes the council note.
-Gambacini et al. Def 2.1 and Chan et al. Def 2.1 do not require `∅ ∈ C`; Chan et al. add it as
+/-- Paper: "A **neural code** is `C ⊆ 2^[n]` with `∅ ∈ C`." (Gambacini et al. Def 2.1 and Chan et al. Def 2.1 do not require `∅ ∈ C`; Chan et al. add it as
 Assumption 2.5. Asking for it only makes a statement "`C` is a neural code and …" stronger.) -/
 def IsNeuralCode {n : ℕ} (C : Finset (Finset (Fin n))) : Prop :=
   ∅ ∈ C
@@ -183,10 +177,10 @@ end Hypotheses
 
 /-! ### The target statements
 
-These are the statements to be proved in later stages. They are stated here,
+These are proved in `RimRule/Theorem1a.lean` and `RimRule/Main.lean`. They are stated here,
 next to the definitions, so a reader can check them against the paper. -/
 
-/-- **Theorem 1(b) (Rim\*)**, paper §5: Let `σ_i ≠ ∅`. If `C` satisfies the core
+/-- **Theorem 1(b) (Rim\*)**: Let `σ_i ≠ ∅`. If `C` satisfies the core
 hypotheses (H1ₘ, H2ₘ, H5′, H6, H7, F_A) together with H3 and H4, then `C` is neither
 open-convex nor closed-convex. (The closed half follows from Theorem 1(a), since H4 implies
 F_B.) -/
@@ -194,7 +188,7 @@ def Theorem1b : Prop :=
   ∀ (n : ℕ) (C : Finset (Finset (Fin n))) (R : Roles n),
     R.i.Nonempty → Core C R → H3 C R → H4 C R → ¬ IsOpenConvex C ∧ ¬ IsClosedConvex C
 
-/-- **Theorem 1(a) (closed Rim)**, paper §5: Let `σ_i ≠ ∅`. If `C` satisfies the core
+/-- **Theorem 1(a) (closed Rim)**: Let `σ_i ≠ ∅`. If `C` satisfies the core
 hypotheses together with F_B, then `C` is not closed-convex. (`σ_m = ∅` allowed.) -/
 def Theorem1a : Prop :=
   ∀ (n : ℕ) (C : Finset (Finset (Fin n))) (R : Roles n),

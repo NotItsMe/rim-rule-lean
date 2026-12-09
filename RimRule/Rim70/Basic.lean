@@ -7,7 +7,7 @@ import RimRule.Theorem1a
 set_option linter.style.header false
 
 /-!
-# Stage 8: bundled hypotheses of Theorem 1
+# Bundled hypotheses of Theorem 1
 
 `Hyps1b C R` and `Hyps1a C R` are the hypotheses of `Theorem1b` and `Theorem1a`
 (`RimRule/Defs.lean`), bundled so one `decide +kernel` checks them all.

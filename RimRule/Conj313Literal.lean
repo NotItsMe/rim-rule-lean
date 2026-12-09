@@ -5,7 +5,7 @@ import RimRule.Mandatory
 set_option linter.style.header false
 
 /-!
-# Conjecture 3.13 counterexample with the literal "locally good" (Stage 10e)
+# Conjecture 3.13 counterexample with the literal "locally good"
 
 Gambacini, Jeffs, Macdonald, Shiu (arXiv 1912.00963), Conjecture 3.13: every locally good code
 on at most 7 neurons is open convex or closed convex.
